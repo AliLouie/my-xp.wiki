@@ -23,3 +23,9 @@
 <div align="center">
 <img width="600" src="https://raw.githubusercontent.com/AliLouie/my-xp/refs/heads/main/images/DiscordLocation.jpeg" alt="DiscordLocation">
 </div>
+
+<div dir="rtl">
+پس از جایگذاری فایل فقط کافیست فایل استارت که با فرمت bat هست را دانلود کنید:
+<br><br/>
+</div>
+[salam](https://github.com/AliLouie/my-xp/blob/main/assets/DiscordStart.bat)
