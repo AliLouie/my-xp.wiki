@@ -26,6 +26,21 @@
 
 <div dir="rtl">
 پس از جایگذاری فایل فقط کافیست فایل استارت که با فرمت bat هست را دانلود کنید:
+<a href="https://github.com/AliLouie/my-xp/blob/main/assets/DiscordStart.bat">دانلود و دریافت</a>
+<br><br/>
+همچنین میتوانید کد مربوط را در همینجا مشاهده کنید:
+این فایل را در هرجایی از سیستم خود می توانید داشته باشید و محدودیتی ندارد
 <br><br/>
 </div>
-[salam](https://github.com/AliLouie/my-xp/blob/main/assets/DiscordStart.bat)
+
+`C:\Users\xxxxxx\AppData\Local\Discord\Update.exe --processStart Discord.exe --a=--proxy-server=http://127.0.0.1:2081`
+
+<div dir="rtl">
+توجه داشته باشید که فایل را در حالت ویرایش باز کنید و به جای xxxxxx نام سیستم خود را تنظیم کنید بعد از آن حتما از استارت بودن کانفیگ v2ray خود در برنامه nekoray مطمئن شوید و فایل استارت را اجرا کنید
+<br><br/>
+</div>
+<div dir="rtl">
+شما می توانید با استفاده برنامه این پروژه و یا حتی پروکسی هایی از نوع socks هم تنظیم کنید صرفا بهینه ترین و مطمئن ترین راه ممکن در این مقاله نوشته و برای اطلاعات بیشتر می توانید به رپو زیر مراجعه کنید:
+<br><br/>
+<a href="https://github.com/aiqinxuancai/discord-proxy">مشاهده discord-proxy</a>
+</div>
